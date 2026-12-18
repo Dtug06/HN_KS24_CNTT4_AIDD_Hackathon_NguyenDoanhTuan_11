@@ -11,3 +11,6 @@ Nguồn PDF §3–5. API dưới /api. TODAY theo cấu hình. Lỗi JSON { "err
 
 ## A3 · Quyết định hoàn vé
 Khách PAID có được trả vé khi ban tổ chức đổi giờ không? Có, nếu rescheduled và eventDate > TODAY. Miễn mốc ba ngày vì thay đổi từ phía tổ chức. Chuyển CANCELLED, refundAmount = finalAmount, giữ chứng từ gốc và loại khỏi báo cáo. Ví dụ #3 hoàn 800000, huỷ lần hai trả 409. Còn một ngày vẫn hoàn, đúng ngày từ chối. PENDING giữ quy tắc A1.
+
+## Đối chiếu sau kiểm thử
+A1–A4 PASS theo các phép kiểm trên seed và fixture trong submission.md §2–4, §6. B đã đối chiếu ba lỗi tại §5. C có lịch sử và bằng chứng tại §1, §6. Việc người thi tự kiểm, nộp link và kết quả chấm trên dữ liệu riêng của giảng viên chưa xác minh.
