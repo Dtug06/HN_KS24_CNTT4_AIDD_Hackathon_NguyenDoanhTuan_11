@@ -14,8 +14,8 @@ public class GlobalExceptionHandler {
     return ResponseEntity.status(ex.getStatus()).body(new ApiErrorResponse(ex.getMessage()));
   }
 
-  @ExceptionHandler(HttpMessageNotReadableException.class)
-  public ResponseEntity<ApiErrorResponse> handleMalformedJson(HttpMessageNotReadableException ex) {
-    return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(new ApiErrorResponse("Invalid JSON payload"));
+  @ExceptionHandler({HttpMessageNotReadableException.class, org.springframework.beans.TypeMismatchException.class})
+  public ResponseEntity<ApiErrorResponse> handleBadInput(Exception ex) {
+    return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(new ApiErrorResponse("Invalid request data"));
   }
 }
