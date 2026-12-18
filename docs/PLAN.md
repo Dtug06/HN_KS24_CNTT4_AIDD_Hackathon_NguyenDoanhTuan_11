@@ -8,3 +8,4 @@
 - AGENT · Baseline 12a78c8, MySQL riêng 33317 có 22 đơn. Đã đọc diff, nhận diện chia nguyên, lấy Optional rỗng và giảm phí một vé duy nhất. Không áp dụng diff.
 - HUMAN · Nguyễn Doanh Tuấn xác nhận dùng Codex, chọn hoàn toàn bộ thực trả trước ngày sự kiện đổi giờ. Chưa ghi nhận tự kiểm chứng.
 - EVIDENCE · Bản gốc node checks/api.mjs --baseline trả trang 4 cho page=5 và 500 cho page=0. Sau sửa, Gradle 13/13 và HTTP 67/67. Hai yêu cầu đồng thời mua 2 VIP sự kiện 4 trả 201 và 409, SQL đếm 4/4 chỗ.
+- AGENT · 2631975 đã qua kiểm thử. Chrome qua Vite tạo #26, thêm và trả tiền #5, huỷ #4, xem lịch sử sau tải lại, báo cáo, không có lỗi console. Hai fixture đổi giờ cách 1/0 ngày trả lần lượt 200/409. Build Vite thành công.
